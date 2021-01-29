@@ -18,5 +18,5 @@
 |徳田||
 |並木||
 |早川||
-|森||[DXLibGames](https://github.com/ha-k-pg-mori/3nd_Semester)|
+|森|[DXLibGames](https://github.com/ha-k-pg-mori/3nd_Semester)|
 |山崎||
