@@ -14,7 +14,7 @@
 |櫻井||
 |佐藤||
 |高須||
-|辻川||
+|辻川|[DXLibGames](https://github.com/ha-k-pg-tsujikawa/2nd-Semester-Task)|
 |徳田||
 |並木||
 |早川||
