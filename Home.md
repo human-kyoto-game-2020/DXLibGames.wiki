@@ -11,7 +11,7 @@
 |岡田||
 |沖原||
 |斎藤||
-|櫻井||
+|櫻井||[DXLibGames](https://github.com/ha-k-pg-Skri/-)|
 |佐藤||
 |高須||
 |辻川|[DXLibGames](https://github.com/ha-k-pg-tsujikawa/2nd-Semester-Task)|
