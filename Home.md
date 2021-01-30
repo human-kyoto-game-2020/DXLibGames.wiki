@@ -17,6 +17,6 @@
 |辻川|[DXLibGames](https://github.com/ha-k-pg-tsujikawa/2nd-Semester-Task)|
 |徳田||
 |並木||
-|早川||
+|早川|[DXLibGames](https://github.com/ha-k-pg-hayakawa/Soukoban)|
 |森|[DXLibGames](https://github.com/ha-k-pg-mori/3nd_Semester)|
 |山崎||
